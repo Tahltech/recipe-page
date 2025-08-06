@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Outfit';
+    src: url("./fonts/outfit/Outfit-VariableFont_wght.ttf");
+}
+@font-face {
+    font-family: 'Young serif';
+    src: url("./fonts/young-serif/YoungSerif-Regular.ttf");
+}
+
+:root {
+    --White: hsl(0, 0%, 100%);
+
+    --Stone100: hsl(30, 54%, 90%);
+    --Stone150: hsl(30, 18%, 87%);
+    --Stone600: hsl(30, 10%, 34%);
+    --Stone900: hsl(24, 5%, 18%);
+    --Brown800: hsl(14, 45%, 36%);
+
+    --Rose800: hsl(332, 51%, 32%);
+    --Rose50: hsl(330, 100%, 98%);
+
+    --basefont: 16px;
+    --font-regular:400;
+    --font-semibold: 600;
+    --font-bold:700;
+
+}
+
+
+
+body {
+    background-color: var(--Stone100);
+    color: var(--Stone900);
+    font-family: Outfit, sans-serif;
+    font-size: var(--basefont);
+
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+
+section {
+    width: 370px;
+    padding: 1rem;
+    background-color: var(--White);
+    border-radius: 1rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+}
+section > img {
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+    margin-bottom: 10px;
+    
+
+}
+section > h1 {
+    font-family: young serif, serif ;
+    font-weight: var(--font-bold);
+    margin-bottom: 10px;
+
+}
+section > h2 {
+    font-weight: var(--font-semibold);
+    margin-bottom: 10px;
+    font-family: young serif, serif;
+    color: var(--Rose800);
+}
+.preparation-time {
+    font-weight: var(--font-regular);
+    background-color: var(--Stone150);
+    width: 100%;
+}
+.ingredients {
+    width: 100%;
+}
+.instructions {
+    width: 100%;
+    padding: 1rem;
+
+}
+.nutrition {
+    width: 100%;
+}
+table {
+    width: 0%;
+    margin-top: 10px;
+
+
+}
+table td,th {
+    width: 100px;
+    padding: 5px;
+    font-weight: var(--font-regular);
+    border-bottom: 1px solid var(--Stone150);
+}
+td {
+   color: var(--Stone600);
+   margin-left: 100%;
+}
